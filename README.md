@@ -4,7 +4,7 @@
 
 This is an n8n community node for [JobsPipe](https://jobspipe.dev). It lets your workflows search live job postings, look up companies and detect the technologies a website runs.
 
-JobsPipe collects job postings from 30+ job boards, public employment services and company career sites and normalizes them into one schema. That makes it useful for sales signals (who is hiring for what), recruiting, job boards and market research.
+JobsPipe collects job postings from 60+ job boards, public employment services and company career sites and normalizes them into one schema. That makes it useful for sales signals (who is hiring for what), recruiting, job boards and market research.
 
 [Installation](#installation) · [Credentials](#credentials) · [Operations](#operations) · [Credits](#credits) · [Examples](#example-workflows) · [Compatibility](#compatibility) · [Resources](#resources)
 
